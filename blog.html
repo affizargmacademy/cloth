@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Blog Cloth - Tips fashion, tren streetwear, dan lifestyle terkini.">
+    <title>Blog - Cloth Streetwear Indonesia</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo"><img
+                    src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=200&h=60&fit=crop" alt="Cloth"
+                    class="logo-img"><span class="logo-text">Cloth</span></a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Beranda</a></li>
+                <li><a href="about.html" class="nav-link">Tentang Kami</a></li>
+                <li><a href="services.html" class="nav-link">Layanan</a></li>
+                <li><a href="blog.html" class="nav-link active">Blog</a></li>
+                <li><a href="contact.html" class="nav-link">Hubungi Kami</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="nav-icon"><i class="fas fa-search"></i></button>
+                <a href="https://wa.me/6281234567890" class="btn-primary">Konsultasi</a>
+            </div>
+            <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-nav-menu">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="about.html">Tentang Kami</a></li>
+            <li><a href="services.html">Layanan</a></li>
+            <li><a href="blog.html" class="active">Blog</a></li>
+            <li><a href="contact.html">Hubungi Kami</a></li>
+        </ul>
+    </div>
+    <section class="page-header">
+        <div class="container">
+            <div class="breadcrumb"><a href="index.html">Beranda</a><span>/</span><span>Blog</span></div>
+            <h1>Blog</h1>
+            <p>Tips fashion, tren streetwear, dan inspirasi lifestyle</p>
+        </div>
+    </section>
+    <section class="blog-section">
+        <div class="container">
+            <div class="blog-filters">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="fashion">Fashion</button>
+                <button class="filter-btn" data-filter="lifestyle">Lifestyle</button>
+                <button class="filter-btn" data-filter="tips">Tips</button>
+            </div>
+            <div class="blog-grid">
+                <article class="blog-card" data-category="fashion">
+                    <img src="https://images.unsplash.com/photo-1529139574466-a302d20539ba?w=600&h=400&fit=crop"
+                        alt="Trend Streetwear 2024">
+                    <div class="blog-content">
+                        <span class="blog-category">Fashion</span>
+                        <h3>Trend Streetwear 2024: Apa yang Harus Kamu Tahu</h3>
+                        <p>Pelajari tren fashion streetwear terkini yang akan mendominasi tahun ini...</p>
+                        <div class="blog-meta"><span><i class="fas fa-calendar"></i> 28 Jan 2024</span><span><i
+                                    class="fas fa-user"></i> Admin</span></div>
+                        <a href="article-detail.html?id=1" class="btn-read-more">Baca Selengkapnya</a>
+                    </div>
+                </article>
+                <article class="blog-card" data-category="lifestyle">
+                    <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?w=600&h=400&fit=crop"
+                        alt="Work From Nature">
+                    <div class="blog-content">
+                        <span class="blog-category">Lifestyle</span>
+                        <h3>Work From Nature di Mojokerto: Alternatif Segar Selain Batu Malang</h3>
+                        <p>Temukan tempat kerja remote dengan suasana alam yang menenangkan...</p>
+                        <div class="blog-meta"><span><i class="fas fa-calendar"></i> 25 Jan 2024</span><span><i
+                                    class="fas fa-user"></i> Admin</span></div>
+                        <a href="article-detail.html?id=2" class="btn-read-more">Baca Selengkapnya</a>
+                    </div>
+                </article>
+                <article class="blog-card" data-category="tips">
+                    <img src="https://images.unsplash.com/photo-1507553532144-b9df5dbcc0e2?w=600&h=400&fit=crop"
+                        alt="Tips Memilih Hoodie">
+                    <div class="blog-content">
+                        <span class="blog-category">Tips</span>
+                        <h3>Tips Memilih Hoodie yang Tepat untuk Gaya Streetwear</h3>
+                        <p>Panduan lengkap memilih hoodie yang sesuai dengan gaya dan kebutuhan...</p>
+                        <div class="blog-meta"><span><i class="fas fa-calendar"></i> 22 Jan 2024</span><span><i
+                                    class="fas fa-user"></i> Admin</span></div>
+                        <a href="article-detail.html?id=3" class="btn-read-more">Baca Selengkapnya</a>
+                    </div>
+                </article>
+                <article class="blog-card" data-category="fashion">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&h=400&fit=crop"
+                        alt="Cyberpunk Fashion">
+                    <div class="blog-content">
+                        <span class="blog-category">Fashion</span>
+                        <h3>Mengenal Gaya Cyberpunk dalam Fashion Modern</h3>
+                        <p>Eksplorasi estetika cyberpunk yang kini populer di dunia fashion...</p>
+                        <div class="blog-meta"><span><i class="fas fa-calendar"></i> 20 Jan 2024</span><span><i
+                                    class="fas fa-user"></i> Admin</span></div>
+                        <a href="article-detail.html?id=4" class="btn-read-more">Baca Selengkapnya</a>
+                    </div>
+                </article>
+                <article class="blog-card" data-category="lifestyle">
+                    <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?w=600&h=400&fit=crop"
+                        alt="Sustainable Fashion">
+                    <div class="blog-content">
+                        <span class="blog-category">Lifestyle</span>
+                        <h3>Sustainable Fashion: Langkah Kecil untuk Bumi</h3>
+                        <p>Cara berpakaian stylish sambil menjaga kelestarian lingkungan...</p>
+                        <div class="blog-meta"><span><i class="fas fa-calendar"></i> 18 Jan 2024</span><span><i
+                                    class="fas fa-user"></i> Admin</span></div>
+                        <a href="article-detail.html?id=5" class="btn-read-more">Baca Selengkapnya</a>
+                    </div>
+                </article>
+                <article class="blog-card" data-category="tips">
+                    <img src="https://images.unsplash.com/photo-1520975661595-6453be3f7070?w=600&h=400&fit=crop"
+                        alt="Mix Match Outfit">
+                    <div class="blog-content">
+                        <span class="blog-category">Tips</span>
+                        <h3>Cara Mix and Match Outfit Streetwear untuk Pemula</h3>
+                        <p>Panduan lengkap memadukan pakaian streetwear agar terlihat keren...</p>
+                        <div class="blog-meta"><span><i class="fas fa-calendar"></i> 15 Jan 2024</span><span><i
+                                    class="fas fa-user"></i> Admin</span></div>
+                        <a href="article-detail.html?id=6" class="btn-read-more">Baca Selengkapnya</a>
+                    </div>
+                </article>
+                <article class="blog-card" data-category="fashion">
+                    <img src="https://images.unsplash.com/photo-1542056380-4596377fa61f?w=600&h=400&fit=crop"
+                        alt="Japanese Streetwear">
+                    <div class="blog-content">
+                        <span class="blog-category">Fashion</span>
+                        <h3>Pengaruh Budaya Jepang dalam Streetwear Global</h3>
+                        <p>Bagaimana Jepang membentuk tren streetwear dunia...</p>
+                        <div class="blog-meta"><span><i class="fas fa-calendar"></i> 12 Jan 2024</span><span><i
+                                    class="fas fa-user"></i> Admin</span></div>
+                        <a href="article-detail.html?id=7" class="btn-read-more">Baca Selengkapnya</a>
+                    </div>
+                </article>
+                <article class="blog-card" data-category="lifestyle">
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600&h=400&fit=crop"
+                        alt="Fashion Investment">
+                    <div class="blog-content">
+                        <span class="blog-category">Lifestyle</span>
+                        <h3>Investasi Fashion: Pakaian yang Bernilai Tinggi</h3>
+                        <p>Cara memilih pakaian yang tidak hanya stylish tapi juga investasi...</p>
+                        <div class="blog-meta"><span><i class="fas fa-calendar"></i> 10 Jan 2024</span><span><i
+                                    class="fas fa-user"></i> Admin</span></div>
+                        <a href="article-detail.html?id=8" class="btn-read-more">Baca Selengkapnya</a>
+                    </div>
+                </article>
+                <article class="blog-card" data-category="tips">
+                    <img src="https://images.unsplash.com/photo-1571513722275-4b41940f54b8?w=600&h=400&fit=crop"
+                        alt="Perawatan Hoodie">
+                    <div class="blog-content">
+                        <span class="blog-category">Tips</span>
+                        <h3>Cara Merawat Hoodie Agar Awet dan Tidak Pudar</h3>
+                        <p>Tips praktis menjaga kualitas hoodie kesayangan Anda...</p>
+                        <div class="blog-meta"><span><i class="fas fa-calendar"></i> 8 Jan 2024</span><span><i
+                                    class="fas fa-user"></i> Admin</span></div>
+                        <a href="article-detail.html?id=9" class="btn-read-more">Baca Selengkapnya</a>
+                    </div>
+                </article>
+            </div>
+            <div class="pagination">
+                <button class="page-btn prev" disabled><i class="fas fa-chevron-left"></i> Sebelumnya</button>
+                <div class="page-numbers">
+                    <button class="page-num active">1</button>
+                    <button class="page-num">2</button>
+                    <button class="page-num">3</button>
+                </div>
+                <button class="page-btn next">Selanjutnya <i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand"><a href="index.html" class="footer-logo"><img
+                            src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=100&h=30&fit=crop"
+                            alt="Cloth"><span>Cloth</span></a>
+                    <p>Streetwear fashion premium Indonesia.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Perusahaan</h4>
+                    <ul>
+                        <li><a href="about.html">Tentang</a></li>
+                        <li><a href="services.html">Layanan</a></li>
+                        <li><a href="contact.html">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Dukungan</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Kebijakan</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright © 2024 cloth.com. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <a href="https://wa.me/6281234567890" class="wa-float" id="waFloat"><i class="fab fa-whatsapp"></i></a>
+    <button class="scroll-top" id="scrollTop"><i class="fas fa-chevron-up"></i></button>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

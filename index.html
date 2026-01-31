@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description"
+        content="Cloth - Streetwear Fashion Terdepan di Indonesia. Temukan koleksi hoodie, jaket, dan aksesoris streetwear premium dengan kualitas terbaik.">
+    <title>Cloth - Streetwear Fashion Premium Indonesia</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=200&h=60&fit=crop"
+                    alt="Cloth Logo" class="logo-img">
+                <span class="logo-text">Cloth</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Beranda</a></li>
+                <li><a href="about.html" class="nav-link">Tentang Kami</a></li>
+                <li><a href="services.html" class="nav-link">Layanan</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="contact.html" class="nav-link">Hubungi Kami</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="nav-icon" id="searchBtn"><i class="fas fa-search"></i></button>
+                <button class="nav-icon" id="cartBtn"><i class="fas fa-shopping-bag"></i><span
+                        class="cart-count">0</span></button>
+                <a href="https://wa.me/6281234567890?text=Halo%20Cloth,%20saya%20ingin%20konsultasi"
+                    class="btn-primary">Konsultasi</a>
+            </div>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-nav-menu">
+            <li><a href="index.html" class="mobile-nav-link active">Beranda</a></li>
+            <li><a href="about.html" class="mobile-nav-link">Tentang Kami</a></li>
+            <li><a href="services.html" class="mobile-nav-link">Layanan</a></li>
+            <li><a href="blog.html" class="mobile-nav-link">Blog</a></li>
+            <li><a href="contact.html" class="mobile-nav-link">Hubungi Kami</a></li>
+        </ul>
+        <a href="https://wa.me/6281234567890?text=Halo%20Cloth,%20saya%20ingin%20konsultasi"
+            class="btn-primary mobile-cta">Konsultasi Sekarang</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">Streetwear Clothing Cyberpunk</div>
+                <h1 class="hero-title">Cloth<span class="title-outline">ie</span></h1>
+                <p class="hero-description">Perkenalkan Double Layered Zipper kami yang inovatif. Gaya Dipadukan dengan
+                    Fungsionalitas. Hoodie ini mengusung keunggulan desain edgy dan kenyamanan maksimal.</p>
+                <div class="hero-actions">
+                    <div class="size-selector">
+                        <span>Ukuran</span>
+                        <div class="size-options">
+                            <button class="size-btn">S</button>
+                            <button class="size-btn active">M</button>
+                            <button class="size-btn">L</button>
+                            <button class="size-btn">XL</button>
+                        </div>
+                    </div>
+                    <div class="color-selector">
+                        <span>Warna</span>
+                        <div class="color-options">
+                            <button class="color-btn active" style="background: #4a5d52"></button>
+                            <button class="color-btn" style="background: #2c2c2c"></button>
+                            <button class="color-btn" style="background: #f5f5f5; border: 1px solid #ddd"></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <button class="btn-cart" onclick="addToCart()"><i class="fas fa-shopping-bag"></i> Tambah ke
+                        Keranjang</button>
+                    <button class="btn-video" onclick="playVideo()"><i class="fas fa-play"></i> Tonton Video</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-slider">
+                    <div class="slide-counter">
+                        <span class="current">01</span>
+                        <span class="divider">/</span>
+                        <span class="total">04</span>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=500&h=600&fit=crop"
+                        alt="Cloth Hoodie Cyberpunk" class="main-product-img">
+                    <div class="hero-features">
+                        <div class="feature-item">
+                            <i class="fas fa-layer-group"></i>
+                            <span>Desain Double-Layered Inovatif</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-paw"></i>
+                            <span>Kantong Kangguru</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-tshirt"></i>
+                            <span>Terinspirasi Techwear</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-gem"></i>
+                            <span>Elegansi Cyberpunk</span>
+                        </div>
+                    </div>
+                    <div class="slide-nav">
+                        <button class="slide-btn prev"><i class="fas fa-chevron-up"></i></button>
+                        <button class="slide-btn next"><i class="fas fa-chevron-down"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-sidebar">
+                <div class="sidebar-section accessories">
+                    <h3>Aksesoris</h3>
+                    <p>Ransel ini memiliki 3 kantong utilitas samping dan sebuah kantong ritsleting utama sebagai fitur
+                        utamanya.</p>
+                    <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=300&h=200&fit=crop"
+                        alt="Accessory Bag">
+                </div>
+                <div class="sidebar-section new-arrivals">
+                    <h3>Koleksi Terbaru</h3>
+                    <p>Semua item kami didesain dengan sizing US. Mulai dari hoodie hingga celana, kami punya yang pas
+                        untuk gaya Anda.</p>
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=300&h=200&fit=crop"
+                        alt="New Arrival">
+                </div>
+            </div>
+        </div>
+        <div class="hero-nav-sidebar">
+            <ul class="category-nav">
+                <li><a href="#" class="active">produk</a></li>
+                <li><a href="#">cerita</a></li>
+                <li><a href="#">manufaktur</a></li>
+                <li><a href="#">kemasan</a></li>
+            </ul>
+        </div>
+        <div class="hero-shop-menu">
+            <h4>Toko</h4>
+            <ul>
+                <li><a href="#">Sepatu</a></li>
+                <li><a href="#">Tas</a></li>
+                <li><a href="#">Aksesoris</a></li>
+                <li><a href="#">Dukungan</a></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Streetwear Section -->
+    <section class="streetwear-section">
+        <div class="container">
+            <div class="streetwear-content">
+                <div class="streetwear-images">
+                    <div class="main-streetwear-img">
+                        <img src="https://images.unsplash.com/photo-1611911813383-67769b37a149?w=500&h=700&fit=crop"
+                            alt="Streetwear Model">
+                        <div class="brand-watermark">Cloth</div>
+                    </div>
+                    <div class="secondary-streetwear-img">
+                        <img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?w=400&h=500&fit=crop"
+                            alt="Streetwear Style">
+                    </div>
+                </div>
+                <div class="streetwear-text">
+                    <h2>Streetwear</h2>
+                    <p>Streetwear telah menjadi populer di kalangan pria dan wanita. Kesederhanaan, fungsionalitas, dan
+                        daya tahan pakaian streetwear adalah alasan besar mengapa sangat populer di kalangan pecinta
+                        fashion urban.</p>
+                    <a href="services.html" class="btn-explore">Jelajahi Koleksi <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="featured-products">
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1618354691551-44de113f0164?w=300&h=400&fit=crop"
+                        alt="Japanese T-Shirt Lazy Star">
+                    <div class="product-info">
+                        <h4>Japanese T-Shirt Lazy Star</h4>
+                        <p class="price">Rp 149.000</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=300&h=400&fit=crop"
+                        alt="Japanese Cap Saturn">
+                    <div class="product-info">
+                        <h4>Japanese Cap Saturn</h4>
+                        <p class="price">Rp 299.000</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=300&h=400&fit=crop"
+                        alt="Men's Messenger Crossbody Bag">
+                    <div class="product-info">
+                        <h4>Men's Messenger Crossbody Bag</h4>
+                        <p class="price">Rp 525.000</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Products Section -->
+    <section class="products-section">
+        <div class="container">
+            <div class="products-header">
+                <div class="products-title">
+                    <h2>Produk Kami</h2>
+                    <p>Kami fokus memproduksi produk berkualitas yang membawa kenyamanan dan kemudahan untuk kehidupan
+                        sehari-hari. Produk kami adalah hal-hal penting yang dibutuhkan orang untuk hidup dan
+                        berkembang. Didirikan pada 2019.</p>
+                </div>
+                <div class="product-filters">
+                    <button class="filter-btn active" data-filter="all">Lihat Semua</button>
+                    <button class="filter-btn" data-filter="shoes">Sepatu</button>
+                    <button class="filter-btn" data-filter="bags">Tas</button>
+                    <button class="filter-btn" data-filter="outerwear">Outerwear</button>
+                    <button class="filter-btn" data-filter="caps">Topi & Tas</button>
+                    <button class="filter-btn" data-filter="hoodies">Hoodie</button>
+                </div>
+                <button class="btn-popular">Populer</button>
+            </div>
+            <div class="products-grid">
+                <div class="product-item" data-category="shoes">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300&h=300&fit=crop"
+                        alt="Sneaker KY JDR">
+                    <div class="product-details">
+                        <h4>Sneaker KY JDR</h4>
+                        <p class="product-price"><span class="old-price">Rp 525.000</span> Rp 399.000</p>
+                    </div>
+                </div>
+                <div class="product-item" data-category="outerwear">
+                    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=300&h=300&fit=crop"
+                        alt="Oversized Jacket Methods">
+                    <div class="product-details">
+                        <h4>Oversized Jacket Methods</h4>
+                        <p class="product-price"><span class="old-price">Rp 720.000</span> Rp 599.000</p>
+                    </div>
+                </div>
+                <div class="product-item" data-category="outerwear">
+                    <img src="https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=300&h=300&fit=crop"
+                        alt="Windbreaker Hiragana">
+                    <div class="product-details">
+                        <h4>Windbreaker Hiragana</h4>
+                        <p class="product-price">Rp 149.000</p>
+                    </div>
+                </div>
+                <div class="product-item" data-category="hoodies">
+                    <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=300&h=300&fit=crop"
+                        alt="Hoodie Cyberpunk Green">
+                    <div class="product-details">
+                        <h4>Hoodie Cyberpunk Green</h4>
+                        <p class="product-price">Rp 450.000</p>
+                    </div>
+                </div>
+                <div class="product-item" data-category="bags">
+                    <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=300&h=300&fit=crop"
+                        alt="Tech Backpack Pro">
+                    <div class="product-details">
+                        <h4>Tech Backpack Pro</h4>
+                        <p class="product-price">Rp 675.000</p>
+                    </div>
+                </div>
+                <div class="product-item" data-category="caps">
+                    <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=300&h=300&fit=crop"
+                        alt="Urban Cap Black">
+                    <div class="product-details">
+                        <h4>Urban Cap Black</h4>
+                        <p class="product-price">Rp 175.000</p>
+                    </div>
+                </div>
+            </div>
+            <div class="products-showcase">
+                <div class="showcase-item men">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=600&fit=crop"
+                        alt="Men Collection">
+                    <div class="showcase-label">Pria</div>
+                </div>
+                <div class="showcase-item women">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=500&h=600&fit=crop"
+                        alt="Women Collection">
+                    <div class="showcase-label">Wanita</div>
+                </div>
+                <div class="showcase-tagline">
+                    <span class="jp-text">一度から体本番社</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Layanan Kami</h2>
+                <p>Kami menyediakan berbagai layanan premium untuk memenuhi kebutuhan fashion streetwear Anda</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-tshirt"></i></div>
+                    <h3>Custom Design</h3>
+                    <p>Layanan desain kustom untuk menciptakan pakaian streetwear unik sesuai keinginan Anda. Tim
+                        desainer profesional kami siap mewujudkan ide Anda.</p>
+                    <a href="service-detail.html?id=custom-design" class="btn-learn-more">Pelajari Lebih Lanjut <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-industry"></i></div>
+                    <h3>Produksi Massal</h3>
+                    <p>Solusi produksi massal untuk brand fashion Anda. Kualitas terjamin dengan harga kompetitif dan
+                        pengerjaan tepat waktu.</p>
+                    <a href="service-detail.html?id=produksi-massal" class="btn-learn-more">Pelajari Lebih Lanjut <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-palette"></i></div>
+                    <h3>Konsultasi Branding</h3>
+                    <p>Konsultasi branding lengkap untuk membangun identitas brand fashion yang kuat dan memorable di
+                        pasar.</p>
+                    <a href="service-detail.html?id=konsultasi-branding" class="btn-learn-more">Pelajari Lebih Lanjut <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-truck"></i></div>
+                    <h3>Distribusi & Logistik</h3>
+                    <p>Layanan distribusi dan logistik terintegrasi untuk memastikan produk Anda sampai ke tangan
+                        pelanggan dengan aman.</p>
+                    <a href="service-detail.html?id=distribusi-logistik" class="btn-learn-more">Pelajari Lebih Lanjut <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Investment Section -->
+    <section class="investment-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Investasi Bersama Kami</h2>
+                <p>Bergabunglah menjadi bagian dari pertumbuhan industri fashion streetwear Indonesia</p>
+            </div>
+            <div class="investment-grid">
+                <div class="investment-card">
+                    <div class="investment-badge">Saham Reguler</div>
+                    <h3>Paket Bronze</h3>
+                    <div class="investment-price">Rp 5.000.000</div>
+                    <ul class="investment-features">
+                        <li><i class="fas fa-check"></i> Kepemilikan 0.1% saham</li>
+                        <li><i class="fas fa-check"></i> Dividen tahunan</li>
+                        <li><i class="fas fa-check"></i> Laporan keuangan bulanan</li>
+                        <li><i class="fas fa-check"></i> Diskon 10% produk</li>
+                    </ul>
+                    <button class="btn-invest"
+                        onclick="openPaymentPopup('Paket Bronze', 5000000, 'Saham reguler dengan kepemilikan 0.1% di Cloth. Cocok untuk pemula yang ingin mulai berinvestasi di industri fashion streetwear Indonesia.')">Investasi
+                        Sekarang</button>
+                </div>
+                <div class="investment-card featured">
+                    <div class="investment-badge">Paling Populer</div>
+                    <h3>Paket Silver</h3>
+                    <div class="investment-price">Rp 15.000.000</div>
+                    <ul class="investment-features">
+                        <li><i class="fas fa-check"></i> Kepemilikan 0.5% saham</li>
+                        <li><i class="fas fa-check"></i> Dividen tahunan</li>
+                        <li><i class="fas fa-check"></i> Laporan keuangan mingguan</li>
+                        <li><i class="fas fa-check"></i> Diskon 20% produk</li>
+                        <li><i class="fas fa-check"></i> Akses event eksklusif</li>
+                    </ul>
+                    <button class="btn-invest"
+                        onclick="openPaymentPopup('Paket Silver', 15000000, 'Saham populer dengan kepemilikan 0.5% di Cloth. Memberikan akses eksklusif ke event dan diskon lebih besar.')">Investasi
+                        Sekarang</button>
+                </div>
+                <div class="investment-card">
+                    <div class="investment-badge">Premium</div>
+                    <h3>Paket Gold</h3>
+                    <div class="investment-price">Rp 50.000.000</div>
+                    <ul class="investment-features">
+                        <li><i class="fas fa-check"></i> Kepemilikan 2% saham</li>
+                        <li><i class="fas fa-check"></i> Dividen tahunan prioritas</li>
+                        <li><i class="fas fa-check"></i> Laporan keuangan real-time</li>
+                        <li><i class="fas fa-check"></i> Diskon 30% produk</li>
+                        <li><i class="fas fa-check"></i> Seat di board meeting</li>
+                        <li><i class="fas fa-check"></i> Merchandise eksklusif</li>
+                    </ul>
+                    <button class="btn-invest"
+                        onclick="openPaymentPopup('Paket Gold', 50000000, 'Saham premium dengan kepemilikan 2% di Cloth. Memberikan hak suara di board meeting dan merchandise eksklusif.')">Investasi
+                        Sekarang</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="testimonials-header">
+                <h2>Testimonial</h2>
+                <div class="testimonial-nav">
+                    <span class="testi-num">01</span>
+                    <span class="testi-current">02</span>
+                    <span class="testi-num">03</span>
+                    <span class="testi-num">04</span>
+                </div>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p>"Kualitas produk Cloth benar-benar luar biasa. Hoodie yang saya beli sangat nyaman dan desainnya
+                        keren. Sudah jadi koleksi favorit saya!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop"
+                            alt="Justus Meirisia">
+                        <div class="author-info">
+                            <h4>Justus Meirisia</h4>
+                            <span>CEO Gamebox</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Pelayanan tim Cloth sangat profesional. Dari konsultasi hingga pengiriman, semuanya berjalan
+                        lancar. Produknya premium dan worth the price!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop"
+                            alt="Eriksen Eriksen">
+                        <div class="author-info">
+                            <h4>Eriksen Eriksen</h4>
+                            <span>CEO Finanter</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Investasi di Cloth adalah keputusan terbaik yang pernah saya buat. Sektor fashion streetwear
+                        Indonesia sangat menjanjikan!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop"
+                            alt="Selly Heppy">
+                        <div class="author-info">
+                            <h4>Selly Heppy</h4>
+                            <span>CEE Founder</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-controls">
+                <button class="testi-btn prev"><i class="fas fa-chevron-up"></i></button>
+                <button class="testi-btn next"><i class="fas fa-chevron-down"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-card">
+                <div class="newsletter-content">
+                    <span class="newsletter-label">NEWSLETTER</span>
+                    <h2>Berlangganan newsletter kami</h2>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Masukkan Email Anda..." required>
+                        <button type="submit"><i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </div>
+                <div class="newsletter-chat">
+                    <div class="chat-header">
+                        <span class="chat-avatar"><i class="fas fa-headset"></i></span>
+                        <span>Hai!</span>
+                    </div>
+                    <div class="chat-messages">
+                        <div class="chat-bubble received">
+                            <p>Hai! Saya asisten Cloth! 👋</p>
+                            <p>Ada pertanyaan? Saya di sini untuk membantu!</p>
+                        </div>
+                        <div class="chat-bubble sent">
+                            <p>Tulis pesan...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Preview Section -->
+    <section class="blog-preview-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Artikel Terbaru</h2>
+                <a href="blog.html" class="btn-view-all">Lihat Semua <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1529139574466-a302d20539ba?w=600&h=400&fit=crop"
+                        alt="Trend Streetwear 2024">
+                    <div class="blog-content">
+                        <span class="blog-category">Fashion</span>
+                        <h3>Trend Streetwear 2024: Apa yang Harus Kamu Tahu</h3>
+                        <p>Pelajari tren fashion streetwear terkini yang akan mendominasi tahun ini...</p>
+                        <a href="article-detail.html?id=1" class="btn-read-more">Baca Selengkapnya</a>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?w=600&h=400&fit=crop"
+                        alt="Work From Nature">
+                    <div class="blog-content">
+                        <span class="blog-category">Lifestyle</span>
+                        <h3>Work From Nature di Mojokerto: Alternatif Segar Selain Batu Malang</h3>
+                        <p>Temukan tempat kerja remote dengan suasana alam yang menenangkan...</p>
+                        <a href="article-detail.html?id=2" class="btn-read-more">Baca Selengkapnya</a>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1507553532144-b9df5dbcc0e2?w=600&h=400&fit=crop"
+                        alt="Tips Memilih Hoodie">
+                    <div class="blog-content">
+                        <span class="blog-category">Tips</span>
+                        <h3>Tips Memilih Hoodie yang Tepat untuk Gaya Streetwear</h3>
+                        <p>Panduan lengkap memilih hoodie yang sesuai dengan gaya dan kebutuhan Anda...</p>
+                        <a href="article-detail.html?id=3" class="btn-read-more">Baca Selengkapnya</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=100&h=30&fit=crop"
+                            alt="Cloth Logo">
+                        <span>Cloth</span>
+                    </a>
+                    <p>Pengiriman ke rumah adalah layanan kurir di mana sebuah toko pakaian beroperasi.</p>
+                    <div class="footer-email">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:halo@cloth.com">halo@cloth.com</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Perusahaan</h4>
+                    <ul>
+                        <li><a href="about.html">Tentang</a></li>
+                        <li><a href="#">Ketentuan Penggunaan</a></li>
+                        <li><a href="#">Kebijakan Privasi</a></li>
+                        <li><a href="#">Cara Kerja</a></li>
+                        <li><a href="contact.html">Hubungi Kami</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Siapa Kami</h4>
+                    <ul>
+                        <li><a href="about.html">Tentang</a></li>
+                        <li><a href="#">Ketentuan Penggunaan</a></li>
+                        <li><a href="#">Kebijakan Privasi</a></li>
+                        <li><a href="#">Cara Kerja</a></li>
+                        <li><a href="contact.html">Hubungi Kami</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Ikuti Kami</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Kebijakan</a></li>
+                        <li><a href="#">Bisnis</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Dukungan</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Kebijakan</a></li>
+                        <li><a href="#">Bisnis</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright © 2024 cloth.com. All Rights Reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Ketentuan Layanan</a>
+                    <a href="#">Kebijakan Privasi</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/6281234567890?text=Halo%20Cloth,%20saya%20ingin%20bertanya" class="wa-float" id="waFloat">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Payment Popup -->
+    <div class="payment-popup" id="paymentPopup">
+        <div class="popup-overlay" onclick="closePaymentPopup()"></div>
+        <div class="popup-content">
+            <button class="popup-close" onclick="closePaymentPopup()"><i class="fas fa-times"></i></button>
+            <div class="popup-header">
+                <h2>Pembayaran Investasi</h2>
+                <p id="packageDescription"></p>
+            </div>
+            <div class="popup-body">
+                <div class="package-info">
+                    <h3 id="packageName"></h3>
+                    <div class="package-price" id="packagePrice"></div>
+                </div>
+                <form class="payment-form" id="paymentForm">
+                    <div class="form-group">
+                        <label>Nama Lengkap</label>
+                        <input type="text" name="fullName" required placeholder="Masukkan nama lengkap">
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" name="email" required placeholder="Masukkan email">
+                    </div>
+                    <div class="form-group">
+                        <label>Nomor WhatsApp</label>
+                        <input type="tel" name="phone" required placeholder="08xxxxxxxxxx">
+                    </div>
+                    <div class="form-group">
+                        <label>Metode Pembayaran</label>
+                        <select name="paymentMethod" required>
+                            <option value="">Pilih metode pembayaran</option>
+                            <option value="bca">Transfer Bank BCA</option>
+                            <option value="mandiri">Transfer Bank Mandiri</option>
+                            <option value="bni">Transfer Bank BNI</option>
+                            <option value="bri">Transfer Bank BRI</option>
+                            <option value="dana">DANA</option>
+                            <option value="ovo">OVO</option>
+                            <option value="gopay">GoPay</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-pay">Lanjutkan Pembayaran</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Video Modal -->
+    <div class="video-modal" id="videoModal">
+        <div class="video-overlay" onclick="closeVideo()"></div>
+        <div class="video-content">
+            <button class="video-close" onclick="closeVideo()"><i class="fas fa-times"></i></button>
+            <iframe id="videoFrame" src="" frameborder="0" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
